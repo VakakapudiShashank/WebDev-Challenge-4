@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aviation Innovation Feature</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'primary-blue': '#2563EB',
+                        'dark-text': '#1F2937',
+                        'subtle-text': '#4B5563',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        
+        .tilt-effect {
+            transition: transform 0.4s ease-out;
+            transform-style: preserve-3d;
+            perspective: 1000px;
+        }
+
+        .tilt-effect:hover {
+            transform: perspective(1000px) rotateX(1deg) rotateY(3deg) scale(1.01);
+        }
+
+        .custom-bullet {
+            background-color: transparent; 
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans min-h-screen flex items-center justify-center p-4 sm:p-8">
+
+    <div class="max-w-7xl mx-auto bg-white p-6 md:p-12 lg:p-20 rounded-xl">
+        <div class="flex flex-col lg:flex-row gap-12 lg:gap-16 items-center">
+            
+            <div class="w-full lg:w-1/2 flex gap-4 tilt-effect h-[560px] max-h-[560px]">
+                
+                <div class="flex-shrink-0 w-2/4">
+                    <img 
+                        src="image1.jpeg" 
+                        alt="Engineer analyzing an aircraft in a hangar" 
+                        class="w-full h-full object-cover rounded-3xl transition-transform duration-300 hover:scale-[1.01]"
+                        onerror="this.onerror=null;this.src='https://placehold.co/380x560/4B5563/FFFFFF?text=Image+1+Missing';"
+                    >
+                </div>
+                
+                <div class="flex flex-col gap-4 w-/4 h-full">
+                    <img 
+                        src="image3.jpeg" 
+                        alt="Pilot smiling in the cockpit" 
+                        class="w-full flex-1 object-cover rounded-3xl transition-transform duration-300 hover:scale-[1.01]"
+                        onerror="this.onerror=null;this.src='https://placehold.co/380x280/374151/FFFFFF?text=Pilot+Image+Missing';"
+                    >
+                    <img 
+                        src="image2.jpeg" 
+                        alt="Crew member with safety vest" 
+                        class="w-full flex-1 object-cover rounded-3xl transition-transform duration-300 hover:scale-[1.01]"
+                        onerror="this.onerror=null;this.src='https://placehold.co/380x280/4B5563/FFFFFF?text=Crew+Image+Missing';"
+                    >
+                </div>
+            </div>
+
+            <div class="w-full lg:w-1/2 space-y-6">
+                <h1 class="text-5xl font-extrabold text-dark-text tracking-tight leading-snug">
+                    Innovating the Future of Aviation
+                </h1>
+
+                <p class="text-lg text-subtle-text">
+                    Revolutionizing aviation with cutting-edge technology and innovative solutions that drive safety, sustainability, and efficiency in the skies.
+                </p>
+
+                <div class="space-y-6">
+                    <div class="flex items-start">
+                        <span class="inline-flex items-center justify-center w-6 h-6 mr-3 text-primary-blue flex-shrink-0 custom-bullet">
+                            <img src="bullet point icon.svg" class="w-full h-full object-contain" alt="Bullet Icon" 
+                                onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSIjMjU2M0VCIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGNsYXNzPSJsdWNpZGUgbHVjaWRlLWRvdCI+PGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMCIgLz48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIgLz48L3N2Zz4='" />
+                        </span>
+                        <div>
+                            <p class="font-semibold text-dark-text text-base">AI Diagnostics for Maintenance:</p>
+                            <p class="text-subtle-text text-sm">Reduce downtime with predirective maintenance.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start">
+                        <span class="inline-flex items-center justify-center w-6 h-6 mr-3 text-primary-blue flex-shrink-0 custom-bullet">
+                            <img src="bullet point icon.svg" class="w-full h-full object-contain" alt="Bullet Icon" 
+                                onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSIjMjU2M0VCIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGNsYXNzPSJsdWNpZGUgbHVjaWRlLWRvdCI+PGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMCIgLz48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIgLz48L3N2Zz4='" />
+                        </span>
+                        <div>
+                            <p class="font-semibold text-dark-text text-base">Fuel-Efficient Aircraft Design:</p>
+                            <p class="text-subtle-text text-sm">Sustainable solution for modern challenges.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start">
+                        <span class="inline-flex items-center justify-center w-6 h-6 mr-3 text-primary-blue flex-shrink-0 custom-bullet">
+                            <img src="bullet point icon.svg" class="w-full h-full object-contain" alt="Bullet Icon" 
+                                onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSIjMjU2M0VCIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGNsYXNzPSJsdWNpZGUgbHVjaWRlLWRvdCI+PGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMCIgLz48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIgLz48L3N2Zz4='" />
+                        </span>
+                        <div>
+                            <p class="font-semibold text-dark-text text-base">Smart Avionics system:</p>
+                            <p class="text-subtle-text text-sm">Intuitive controls and data-driven flight analytics.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="#" class="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-xl text-white bg-primary-blue hover:bg-blue-700 transition duration-300 ease-in-out transform hover:scale-[1.02]">
+                    Discover Our Innovations
+                    <svg class="ml-2 w-4 h-4" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </a>
+            </div>
+            
+        </div>
+    </div>
+
+</body>
+</html>
